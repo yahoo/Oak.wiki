@@ -18,3 +18,7 @@ Figure 1 bellow depicts the results of a put-only workload. Oak is markedly fast
 **Figure 1** (ingestion):
 
 ![](https://user-images.githubusercontent.com/12136181/85211251-e68cd900-b34f-11ea-8017-095b4fd701f4.png)
+
+**Figure 2** (putIfAbsentComputeIfPresent):
+
+![PUT IF ABSENT COMPUTE IF PRESENT only (after 10GB ingested)](https://user-images.githubusercontent.com/12136181/85219042-000e3f00-b3a9-11ea-8a76-ed7243fceb4b.png)
