@@ -2,9 +2,11 @@ We hope you are familiar with **Yahoo Hack Together Hackathon** initiative. If n
 
 You are very welcome to participate and contribute your code, suggestion, review, idea as part of one of our issues. The issues are spread from very easy (requiring minimal time) to complex and challenging (like adding new feature). Here you can find a list of issues by topics:
 
+### Open ended
+* [Simple Example Application (#135)](https://github.com/yahoo/Oak/issues/135#issue-818199957)
 
 ### New feature
-* [Single-threaded OakMap](https://github.com/yahoo/Oak/issues/134#issue-818182677)
+* [Single-threaded OakMap (#134)](https://github.com/yahoo/Oak/issues/134#issue-818182677)
 
 ### New challenging feature
 * [Eliminating ByteBuffers (#132)](https://github.com/yahoo/Oak/issues/132#issue-818148330)
