@@ -1,0 +1,1 @@
+We hope you are familiar with **Yahoo Hack Together Hackathon** initiative. If not here you can find more info: [all projects website](https://yahoo.github.io/hacktogether/).
