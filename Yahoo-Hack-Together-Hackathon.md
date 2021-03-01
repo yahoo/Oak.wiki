@@ -9,6 +9,9 @@ You are very welcome to participate and contribute your code, suggestion, review
 ### Open ended
 * [Simple Example Application (#135)](https://github.com/yahoo/Oak/issues/135#issue-818199957)
 
+### New easy feature
+* [Add AbstractMap.containsKey API (#62)](https://github.com/yahoo/Oak/issues/62#issue-515525669)
+
 ### New feature
 * [Single-threaded OakMap (#134)](https://github.com/yahoo/Oak/issues/134#issue-818182677)
 
