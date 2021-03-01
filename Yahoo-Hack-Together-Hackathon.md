@@ -2,6 +2,9 @@ We hope you are familiar with **Yahoo Hack Together Hackathon** initiative. If n
 
 You are very welcome to participate and contribute your code, suggestion, review, idea as part of one of our issues. The issues are spread from very easy (requiring minimal time) to complex and challenging (like adding new feature). Here you can find a list of issues by topics:
 
+### Quick and easy
+* [Ideas about Oak](https://github.com/yahoo/Oak/issues/139#issue-818599585)
+
 ### Testing infrastructure
 * [Automatic Test Coverage Check (#137)](https://github.com/yahoo/Oak/issues/137#issue-818579931)
 * [Add known problem test (#136)](https://github.com/yahoo/Oak/issues/136#issue-818201112)
