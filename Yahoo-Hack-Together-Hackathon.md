@@ -5,6 +5,10 @@ You are very welcome to participate and contribute your code, suggestion, review
 ### Quick and easy
 * [Ideas about Oak](https://github.com/yahoo/Oak/issues/139#issue-818599585)
 
+### Documentation
+* [Documentation Review (#140)](https://github.com/yahoo/Oak/issues/140#issue-818607146)
+* [Update Code Examples (#31)](https://github.com/yahoo/Oak/issues/31#issue-426524861)
+
 ### Testing infrastructure
 * [Automatic Test Coverage Check (#137)](https://github.com/yahoo/Oak/issues/137#issue-818579931)
 * [Add known problem test (#136)](https://github.com/yahoo/Oak/issues/136#issue-818201112)
