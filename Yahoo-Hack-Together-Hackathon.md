@@ -14,6 +14,7 @@ You are very welcome to participate and contribute your code, suggestion, review
 
 ### New feature
 * [Single-threaded OakMap (#134)](https://github.com/yahoo/Oak/issues/134#issue-818182677)
+* [Add common serializers (#138)](https://github.com/yahoo/Oak/issues/138#issue-818593475)
 
 ### New challenging feature
 * [Eliminating ByteBuffers (#132)](https://github.com/yahoo/Oak/issues/132#issue-818148330)
