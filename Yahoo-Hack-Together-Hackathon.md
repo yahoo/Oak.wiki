@@ -12,6 +12,7 @@ You are very welcome to participate and contribute your code, suggestion, review
 ### Testing infrastructure
 * [Automatic Test Coverage Check (#137)](https://github.com/yahoo/Oak/issues/137#issue-818579931)
 * [Add known problem test (#136)](https://github.com/yahoo/Oak/issues/136#issue-818201112)
+* [Executers instead of Threads (#142)](https://github.com/yahoo/Oak/issues/142#issue-819826514)
 
 ### Open ended
 * [Simple Example Application (#135)](https://github.com/yahoo/Oak/issues/135#issue-818199957)
