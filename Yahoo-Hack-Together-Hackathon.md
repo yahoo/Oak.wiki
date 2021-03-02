@@ -16,6 +16,7 @@ You are very welcome to participate and contribute your code, suggestion, review
 
 ### Benchmarking
 * [OakBuffers benchmark (#143)](https://github.com/yahoo/Oak/issues/143#issue-819834621)
+* [Memory Consumption Benchmark (#144)](https://github.com/yahoo/Oak/issues/144#issue-819842959)
 
 ### Open ended
 * [Simple Example Application (#135)](https://github.com/yahoo/Oak/issues/135#issue-818199957)
