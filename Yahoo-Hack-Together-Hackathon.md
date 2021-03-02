@@ -33,5 +33,6 @@ You are very welcome to participate and contribute your code, suggestion, review
 * [Eliminating ByteBuffers (#132)](https://github.com/yahoo/Oak/issues/132#issue-818148330)
 * [JDK14 Support (#133)](https://github.com/yahoo/Oak/issues/133#issue-818149521)
  
-
+### Bugs
+* [Bug found and fixed (#145)](https://github.com/yahoo/Oak/issues/145#issue-819846386)
  
