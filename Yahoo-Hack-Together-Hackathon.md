@@ -1,6 +1,6 @@
 We hope you are familiar with **Yahoo Hack Together Hackathon** initiative. If not, here you can find more info: [all projects website](https://yahoo.github.io/hacktogether/), [registration](https://docs.google.com/forms/d/e/1FAIpQLScFq4Bjrh5tVxDFWGlXROzNP-biUtVW7ZSNXCNzKVp8tg7Knw/viewform), [Oak Presentation](https://www.youtube.com/watch?v=0xqiAp_fNF8).
 
-You are very welcome to participate and contribute your code, suggestion, review, idea as part of one of our issues. The issues are spread from very easy (requiring minimal time) to complex and challenging (like adding new feature). Here you can find a list of issues by topics:
+You are very welcome to participate and contribute your code, suggestion, review, idea as part of one of our issues. The issues are spread from very easy (requiring minimal time) to complex and challenging (like adding new feature). The resulting PR can enter the Oak repository after code review. Prior to code review, the PR should compile, pass the test, and not to deteriorate the performance seen in the benchmarks. Here you can find a list of issues by topics:
 
 ### Quick and easy
 * [Ideas about Oak](https://github.com/yahoo/Oak/issues/139#issue-818599585)
@@ -13,6 +13,9 @@ You are very welcome to participate and contribute your code, suggestion, review
 * [Automatic Test Coverage Check (#137)](https://github.com/yahoo/Oak/issues/137#issue-818579931)
 * [Add known problem test (#136)](https://github.com/yahoo/Oak/issues/136#issue-818201112)
 * [Executers instead of Threads (#142)](https://github.com/yahoo/Oak/issues/142#issue-819826514)
+
+### Benchmarking
+* [OakBuffers benchmark (#143)](https://github.com/yahoo/Oak/issues/143#issue-819834621)
 
 ### Open ended
 * [Simple Example Application (#135)](https://github.com/yahoo/Oak/issues/135#issue-818199957)
