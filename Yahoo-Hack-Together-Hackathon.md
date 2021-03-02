@@ -3,7 +3,7 @@ We hope you are familiar with **Yahoo Hack Together Hackathon** initiative. If n
 You are very welcome to participate and contribute your code, suggestion, review, idea as part of one of our issues. The issues are spread from very easy (requiring minimal time) to complex and challenging (like adding new feature). The resulting PR can enter the Oak repository after code review. Prior to code review, the PR should compile, pass the test, and not to deteriorate the performance seen in the benchmarks. Here you can find a list of issues by topics:
 
 ### Quick and easy
-* [Ideas about Oak](https://github.com/yahoo/Oak/issues/139#issue-818599585)
+* [Ideas about Oak (#139)](https://github.com/yahoo/Oak/issues/139#issue-818599585)
 
 ### Documentation
 * [Documentation Review (#140)](https://github.com/yahoo/Oak/issues/140#issue-818607146)
