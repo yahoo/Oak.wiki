@@ -20,6 +20,13 @@ void putIfAbsentComputeIfPresent(K key, V value, Consumer<OakWBuffer> computer);
 ```
 
 ## Data Retrieval
+**Oak** iterators implement the standard [Iterator](https://docs.oracle.com/javase/8/docs/api/java/util/Iterator.html) interface.
+The follwoing functions are supported.
+- *hasNext()*: Returns true if the iteration has more elements.
+- *next()*: Returns the next element in the iteration.
+- *remove()*: Removes from the underlying collection the last element returned by this iterator. 
+  This method can be called only once per call to next(). If the entry was changed, between the call of the next() and remove(), it is deleted regardless.
+
 ```java
 // Returns deserialized copy of the value to which the key is mapped
 V get(K key); 
